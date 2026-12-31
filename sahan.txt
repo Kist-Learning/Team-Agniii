@@ -18,4 +18,77 @@ int main()
         }
     }
     return 0;
-}Sahan Dada
+}
+
+-----------ADDED MATRIX MULTIPLICATION CODE----------
+
+#include<stdio.h>
+int main()
+{
+    int r1=0,c1=0,r2=0,c2=0,i=0,j=0,k=0;
+    input:
+    printf("How many rows and colum(s) [1st matrix]: ");
+    scanf("%d%d",&r1,&c1);
+    printf("How many rows and colum(s) [2nd matrix]: ");
+    scanf("%d%d",&r2,&c2);
+
+    if(c1!=r2)
+    {
+        printf("\nYour input is wrong!\n");
+        printf("The input includes\n%d column(s) in 1st matrix\n%d rows in second matrix.\n",c1,r2);
+        printf("To mulitply two matrices the column of 1st matrix should be same as row of 2nd matrix.\n");
+        printf("Please try again!\n");
+        goto input;
+    }
+
+    int a[r1][c1],b[r2][c2],c[r1][c2];
+
+    /*1st matrix*/
+    printf("\nFirst matrix\n");
+    for(i=0;i<r1;i++)
+    {
+        for(j=0;j<c1;j++)
+        {
+            printf("a[%d][%d] value = ",i,j);
+            scanf("%d",&a[i][j]);
+        }
+    }
+
+    /*2nd matrix*/
+    printf("Second matrix\n");
+    for(i=0;i<r2;i++)
+    {
+        for(j=0;j<c2;j++)
+        {
+            printf("b[%d][%d] value = ",i,j);
+            scanf("%d",&b[i][j]);
+        }
+    }
+
+    /*Calculation*/
+
+    for(i=0;i<r1;i++)
+    {
+        for(j=0;j<c2;j++)
+        {
+            c[i][j]=0;
+            for(k=0;k<c1;k++)
+            {
+                c[i][j]=c[i][j]+a[i][j]*b[i][j];
+            }
+        }
+    }
+
+    /*Displaying result*/
+    printf("\nProduct matrix:\n\n");
+    for(i=0;i<r1;i++)
+    {
+        for(j=0;j<c2;j++)
+        {
+            printf("%d\t",c[i][j]);
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
