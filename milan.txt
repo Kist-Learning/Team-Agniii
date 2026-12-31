@@ -66,3 +66,59 @@ int main(void) {
     }
     return 0;
 }
+
+Switch case added
+
+#include<stdio.h>
+#include<stdlib.h>
+int main()
+{
+	int choice=0;
+	int a=0, b=0, res=0;
+	
+while(1)
+{
+	
+	printf("\n Calculator");
+	printf("\n________________");
+	printf("\n 1. Add");
+	printf("\n 2. Sub");
+	printf("\n 3. Product");
+	printf("\n 4. Divide");
+	printf("\n 5. Exit");
+	printf("\n Enter your choice:");
+	scanf("%d",&choice);
+	printf("\n Enter 2 no:");
+	scanf("%d %d",&a,&b);
+	switch(choice)
+	{
+		//case 'A':
+		//case 'a':
+		case 1:
+			res=a+b;
+			printf("\n Result=%d",res);
+		break;
+		case 2:
+			res=a-b;
+			printf("\n Result=%d",res);
+		break;
+		case 3:
+		//product code
+			res=a*b;
+			printf("\n Result=%d",res);
+		break;
+		case 4:
+		//Divide code
+			res=a/b;
+			printf("\n Result=%d",res);
+		break;
+		case 5:
+		//Exit code
+			exit(0);
+		break;
+		default:
+			printf("\n Sorry, YOu have entered wrong option");
+	}
+}
+	return 0;
+}
