@@ -46,3 +46,23 @@ int main() {
 
     return 0;
 }
+
+
+Pattern code:
+
+//pattern
+
+#include <stdio.h>
+int main(void) {
+    int n, i, j;
+    printf("Enter n: ");
+    scanf("%d", &n);
+
+    for (i = 1; i <= n; i++) {        /* one pass per row   */
+        for (j = 1; j <= i; j++) {    /* i stars in row i   */
+            printf("* ");
+        }
+        printf("\n");                 /* end the row        */
+    }
+    return 0;
+}
