@@ -80,3 +80,10 @@ int main()
     scanf("%d", &n);
 
     temp1 = n;
+
+for (temp = n; temp > 0; temp = temp / 10)
+    {
+        count++;
+    }
+
+    printf("\n No of digits : %d ", count);
