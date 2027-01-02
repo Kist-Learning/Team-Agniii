@@ -365,3 +365,35 @@ int main()
 	}
 			return 0;
 }
+
+Code to find type of triangle
+
+#include<stdio.h>
+int main()
+{
+	int side1=0, side2=0, side3=0;
+	printf("Enter the 3 side of a Triangle : \n");
+	scanf("%d %d %d", &side1, &side2, &side3);
+	
+	if(side1 + side2 <= side3 || side1 + side3 <= side2 || side3 + side2 <= side1)
+	{
+		printf("Triangle is Invalide");
+	}
+	
+	else if(side1 == side2 && side2 == side3)
+	{
+		printf("Triandle is Equilateral");
+	}
+	
+	else if(side1 == side2 || side2 == side3 || side1 == side3)
+	{
+		printf("Triangle is Isosceles");
+	}
+	
+	else
+	{
+		printf("Triangle is scalene");
+	}
+	
+	return 0;
+}
