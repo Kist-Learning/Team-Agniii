@@ -412,7 +412,7 @@ struct Student {
 int main() {
     struct Student s[100];
     int choice, count = 0, i;
-    float total = 0, average;
+   int total = 0, average;
 
     while (1) {
         printf("\n===== STUDENT MANAGEMENT SYSTEM =====\n");
@@ -453,7 +453,13 @@ int main() {
                 total = total + s[i].marks;
             }
 
-            average = total / count;
+            if (count > 0) {
+    average = total / count;
+    printf("Average marks: %.2f\n", average);
+	}
+ else {
+    printf("No student records available!\n");
+	}
             printf("Average marks: %.2f\n", average);
             break;
 
