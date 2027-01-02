@@ -120,3 +120,8 @@ int main() {
     hours   = totalSeconds / 3600;
     minutes = (totalSeconds % 3600) / 60;
     seconds = totalSeconds % 60;
+
+ printf("%d seconds = %d hr %d min %d sec\n", totalSeconds, hours, minutes, seconds);
+
+    return 0;
+}
