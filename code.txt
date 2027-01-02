@@ -159,3 +159,15 @@ int main()
 	printf("Save your file in C :\\BIT \\Practice");
 	return 0;
 }
+
+Code to check datatype size:
+
+#include<stdio.h>
+int main()
+{
+	printf("The size of char : %d bytes\n",sizeof(char));
+	printf("The size of int : %d bytes\n",sizeof(int));
+	printf("The size of float : %d bytes\n",sizeof(float));
+	printf("The size of double : %d bytes\n",sizeof(double));
+	return 0;
+}
