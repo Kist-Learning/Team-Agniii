@@ -295,3 +295,30 @@ int main()
 
 	return 0;
 }
+
+Read a number and check whether it is positive, negative or zero.
+
+#include<stdio.h>
+int main()
+{
+	int n=0;
+	printf("Enter any number : ");
+	scanf("%d", &n);
+	
+	if(n>0)
+	{
+		printf("\nThe given number is positive", n);
+	}
+	
+	else if(n==0)
+	{
+		printf("\nThe given number is zero", n);
+	}
+	
+	else
+	{
+		printf("\nThe given number is negative");
+	}
+	
+	return 0;
+}
