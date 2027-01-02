@@ -87,3 +87,9 @@ for (temp = n; temp > 0; temp = temp / 10)
     }
 
     printf("\n No of digits : %d ", count);
+
+ for (temp = n; temp > 0; temp = temp / 10)
+    {
+        rem = temp % 10;
+        sum = sum + (int)round(pow(rem, count));
+    }
