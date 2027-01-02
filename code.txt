@@ -322,3 +322,46 @@ int main()
 	
 	return 0;
 }
+
+
+/* Read a student's percentage and print the division: 80 and above Distinction, 60?79 First
+Division, 45?59 Second Division, 32?44 Pass, below 32 Fail. Reject values below 0 or
+above 100 */
+
+#include<stdio.h>
+int main()
+{
+	int percentage=0;
+	printf("Enter the percentage of student: ");
+	scanf("%d", &percentage);
+	
+	if(percentage>=0 && percentage<=100)
+	{
+	
+		if(percentage>=80 && percentage<=100)
+		{
+			printf("Distinction\n");
+		}
+		else if(percentage>=60 && percentage<=79)
+		{
+			printf("First Division\n");
+		}
+		else if(percentage>=45 && percentage<=59)
+		{
+			printf("Second Division\n");
+		}
+		else if(percentage>=32 && percentage<=44)
+		{
+			printf("Pass\n");
+		}
+		else
+		{
+			printf("Fail\n");
+		}
+	}
+	else 
+	{
+		printf("Invalide percentage");
+	}
+			return 0;
+}
