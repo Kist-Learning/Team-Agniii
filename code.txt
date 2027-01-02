@@ -422,7 +422,7 @@ int main() {
         printf("4. Exit\n");
 
         printf("Enter choice: ");
-        scanf("%d", choice);
+        scanf("%d", &choice);
 
         switch (choice) {
 
