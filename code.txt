@@ -221,3 +221,21 @@ int main()
 	printf("\n %.0f Celsius = %.2f Fahrenheit  ", C, F);
 	return 0;
 }
+
+swap numbers:
+
+#include<stdio.h>
+int main()
+{
+	int a=0, b=0, c=0;
+	printf("\n Enter the value of a and b : ");
+	scanf("%d %d", &a, &b);
+	
+	a = a + b;
+	b = a - b;
+	a = a - b;
+	
+	printf("\n After swapping a : %d",a);
+	printf("\n After swapping b : %d",b);
+	return 0;
+}
