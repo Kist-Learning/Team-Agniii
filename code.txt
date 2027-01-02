@@ -145,3 +145,17 @@ str[len - 1 - i] = temp;
 printf("Reversed: %s\n", str);
 return 0;
 }
+
+Simple printf code :
+
+#include<stdio.h>
+int main()
+{
+	printf("Name = \t\tMilan Karki\n");
+	printf("College = \tKIST\n");
+	printf("Program = \tBIT\n");
+	
+	printf("\nShe said, \"C is fun!\"\n");
+	printf("Save your file in C :\\BIT \\Practice");
+	return 0;
+}
