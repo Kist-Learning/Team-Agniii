@@ -397,3 +397,74 @@ int main()
 	
 	return 0;
 }
+
+
+Studnt management system:
+
+#include <stdio.h>
+
+struct Student {
+    int roll;
+    char name[50];
+    float marks;
+};
+
+int main() {
+    struct Student s[100];
+    int choice, count = 0, i;
+    float total = 0, average;
+
+    while (1) {
+        printf("\n===== STUDENT MANAGEMENT SYSTEM =====\n");
+        printf("1. Add Student\n");
+        printf("2. Display Students\n");
+        printf("3. Calculate Average\n");
+        printf("4. Exit\n");
+
+        printf("Enter choice: ");
+        scanf("%d", choice);
+
+        switch (choice) {
+
+        case 1:
+            printf("Enter roll number: ");
+            scanf("%d", &s[count].roll);
+
+            printf("Enter name: ");
+            scanf("%s", s[count].name);
+
+            printf("Enter marks: ");
+            scanf("%f", &s[count].marks);
+
+            count++;
+            printf("Student added successfully!\n");
+            break;
+
+        case 2:
+            for (i = 0; i <= count; i++) {
+                printf("\nRoll: %d", s[i].roll);
+                printf("\nName: %s", s[i].name);
+                printf("\nMarks: %.2f\n", s[i].marks);
+            }
+            break;
+
+        case 3:
+            for (i = 0; i < count; i++) {
+                total = total + s[i].marks;
+            }
+
+            average = total / count;
+            printf("Average marks: %.2f\n", average);
+            break;
+
+        case 4:
+            printf("Thank you!\n");
+            return 0;
+
+        default:
+            printf("Invalid choice!\n");
+        }
+    }
+
+    return 0;
+}
