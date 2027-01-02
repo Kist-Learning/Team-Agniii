@@ -441,7 +441,7 @@ int main() {
             break;
 
         case 2:
-            for (i = 0; i <= count; i++) {
+           for (i = 0; i < count; i++) {
                 printf("\nRoll: %d", s[i].roll);
                 printf("\nName: %s", s[i].name);
                 printf("\nMarks: %.2f\n", s[i].marks);
