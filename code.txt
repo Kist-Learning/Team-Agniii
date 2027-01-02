@@ -427,18 +427,24 @@ int main() {
         switch (choice) {
 
         case 1:
-            printf("Enter roll number: ");
-            scanf("%d", &s[count].roll);
+           case 1:
+    if (count < 100) {
+        printf("Enter roll number: ");
+        scanf("%d", &s[count].roll);
 
-            printf("Enter name: ");
-            scanf("%s", s[count].name);
+        printf("Enter name: ");
+        scanf("%49s", s[count].name);
 
-            printf("Enter marks: ");
-            scanf("%f", &s[count].marks);
+        printf("Enter marks: ");
+        scanf("%f", &s[count].marks);
 
-            count++;
-            printf("Student added successfully!\n");
-            break;
+        count++;
+        printf("Student added successfully!\n");
+    }
+    else {
+        printf("Student limit reached!\n");
+    }
+    break;
 
         case 2:
            for (i = 0; i < count; i++) {
