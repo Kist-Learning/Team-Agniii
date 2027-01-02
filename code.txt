@@ -171,3 +171,21 @@ int main()
 	printf("The size of double : %d bytes\n",sizeof(double));
 	return 0;
 }
+
+Sun and Average:
+
+#include<stdio.h>
+int main()
+{
+	float num1=0, num2=0, num3=0;
+	float sum=0, average=0;
+	
+	printf("Enter any three number : \n");
+	scanf("%f %f %f", &num1, &num2, &num3);
+	
+	sum = num1 + num2 + num3;
+	average = sum/3;
+	
+	printf("Sum = %.2f\n Average = %.2f", sum, average);
+	return 0;
+}
