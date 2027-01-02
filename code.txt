@@ -105,3 +105,13 @@ for (temp = n; temp > 0; temp = temp / 10)
 
     return 0;
 }
+
+Time converter code
+
+#include <stdio.h>
+
+int main() {
+    int totalSeconds=0, hours=0, minutes=0, seconds=0;
+
+    printf("Enter time in seconds: ");
+    scanf("%d", &totalSeconds);
