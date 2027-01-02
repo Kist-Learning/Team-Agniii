@@ -66,3 +66,17 @@ input:
 
     return 0;
 }
+
+Armstrong
+
+#include <stdio.h>
+#include <math.h>
+
+int main()
+{
+    int n = 0, count = 0, temp = 0, temp1 = 0, sum = 0, rem = 0;
+
+    printf("\nEnter a Number : ");
+    scanf("%d", &n);
+
+    temp1 = n;
