@@ -239,3 +239,22 @@ int main()
 	printf("\n After swapping b : %d",b);
 	return 0;
 }
+
+Sum of 3 digit numbers without loop:
+
+#include<stdio.h>
+int main()
+{
+	int n=0, sum=0, last=0, middle=0, first=0;
+	printf("Enter a number : \n");
+	scanf("%d", &n);
+	
+	last = n % 10;
+	middle = (n/10) % 10;
+	first = n / 100;
+	
+	sum = last + middle + first;
+	
+	printf("Sum : %d ", sum);
+	return 0;
+}
