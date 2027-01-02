@@ -206,3 +206,18 @@ int main()
 	printf("\nThe ASCII value is : %d",ch);
 	return 0;
 }
+
+Celcius and Fahrenheit convert code 
+
+#include<stdio.h>
+int main()
+{
+	float C=0, F=0;
+	printf("Enter a Celsius : ");
+	scanf("%f", &C);
+	
+	F = (9.0/5)*C + 32;
+	
+	printf("\n %.0f Celsius = %.2f Fahrenheit  ", C, F);
+	return 0;
+}
